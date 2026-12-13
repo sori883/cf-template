@@ -172,8 +172,8 @@ importers:
         specifier: workspace:*
         version: link:../db
       hono:
-        specifier: ^5.0.1
-        version: 5.0.1
+        specifier: ^5.0.2
+        version: 5.0.2
     devDependencies:
       '@acme/eslint-config':
         specifier: workspace:^
@@ -3742,8 +3742,8 @@ packages:
   hermes-parser@0.25.1:
     resolution: {integrity: sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA==}
 
-  hono@5.0.1:
-    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
+  hono@5.0.2:
+    resolution: {integrity: sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==}
     engines: {node: '>=22.12.0'}
 
   hookified@1.15.1:
@@ -8502,7 +8502,7 @@ snapshots:
     dependencies:
       hermes-estree: 0.25.1
 
-  hono@5.0.1: {}
+  hono@5.0.2: {}
 
   hookified@1.15.1: {}
 
