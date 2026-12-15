@@ -20,7 +20,7 @@
   "dependencies": {
     "@acme/auth": "workspace:*",
     "@acme/db": "workspace:*",
-    "hono": "^5.0.2"
+    "hono": "^5.0.3"
   },
   "devDependencies": {
     "@acme/eslint-config": "workspace:^",
